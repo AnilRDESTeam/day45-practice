@@ -1,6 +1,6 @@
 # day45-practice
 Pricing
-Default tax rate: 12%
+Default tax rate: 18%
 Shipping fee: 50
 Support: billing@example.com
 
